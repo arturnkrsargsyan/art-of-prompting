@@ -1,6 +1,17 @@
 {
   "name": "art-of-prompting",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Prompting techniques and thinking tools as Claude skills: interviews, critique, brainstorming, pre-mortems, MVP shaping, debugging, planning and decisions.",
-  "keywords": ["prompting", "skills", "reverse-prompting", "interview", "productivity"]
+  "author": {
+    "name": "arturnkrsargsyan"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/arturnkrsargsyan/art-of-prompting",
+  "keywords": [
+    "prompting",
+    "skills",
+    "reverse-prompting",
+    "interview",
+    "productivity"
+  ]
 }

@@ -84,3 +84,7 @@ skills/
 2. Add a row to the table above.
 3. Bump `version` in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`.
 4. Run `claude plugin validate .`
+
+## License
+
+[MIT](LICENSE)
