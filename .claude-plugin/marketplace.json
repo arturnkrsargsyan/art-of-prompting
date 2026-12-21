@@ -1,0 +1,19 @@
+{
+  "name": "prompt-skills",
+  "owner": {
+    "name": "arturnkrsargsyan"
+  },
+  "metadata": {
+    "description": "Prompting techniques packaged as Claude skills.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "prompt-skills",
+      "source": "./",
+      "description": "Prompting techniques as skills, starting with reverse prompting: Claude interviews you before bigger tasks.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

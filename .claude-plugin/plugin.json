@@ -1,0 +1,6 @@
+{
+  "name": "prompt-skills",
+  "version": "0.1.0",
+  "description": "Prompting techniques as skills, starting with reverse prompting: Claude interviews you before bigger tasks.",
+  "keywords": ["prompting", "skills", "reverse-prompting", "interview", "productivity"]
+}
