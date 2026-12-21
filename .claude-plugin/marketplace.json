@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Prompting techniques packaged as Claude skills.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "art-of-prompting",
       "source": "./",
-      "description": "Prompting techniques as skills: reverse prompting, rate and refine, and give me five.",
-      "version": "0.2.0",
+      "description": "Prompting techniques and thinking tools as Claude skills: interviews, critique, brainstorming, pre-mortems, MVP shaping, debugging, planning and decisions.",
+      "version": "0.3.0",
       "category": "productivity"
     }
   ]
