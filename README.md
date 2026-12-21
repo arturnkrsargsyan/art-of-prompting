@@ -7,7 +7,9 @@ shipped as a Claude Code plugin marketplace.
 
 | Skill | What it does |
 | --- | --- |
-| [`reverse-prompting`](skills/reverse-prompting/SKILL.md) | Before bigger tasks (plans, important emails, project outlines, agendas, documents), or when you say "interview me", Claude asks clarifying questions, one at a time and as many as the task needs, about audience, context, objective and tone. It skips what it already knows, and skips the interview for quick requests or when you say "just do it". |
+| [`reverse-prompting`](skills/reverse-prompting/SKILL.md) | Before bigger tasks (plans, important emails, project outlines, agendas, documents), or when you say "interview me", Claude asks clarifying questions one at a time about audience, context, objective and tone, as many as the task needs. For longer work it shows a short plan for your OK before drafting. It skips what it already knows, and skips the interview for quick requests or when you say "just do it". |
+| [`rate-and-refine`](skills/rate-and-refine/SKILL.md) | Say "rate it", "make it 100" or "refine this": Claude critiques the draft against your real goal (audience, objective, tone), lists the specific gaps, then rewrites to fix only those and keeps it short. If the draft is already good, it says so. |
+| [`give-me-five`](skills/give-me-five/SKILL.md) | For ideas, names, titles or approaches, or when you say "give me five": five genuinely different options, each labelled by its angle, plus Claude's pick. Then it offers five more, even more radical. |
 
 ## Install
 
@@ -49,9 +51,11 @@ settings.
 
 ## Using a skill
 
-Skills load on their own when a request matches. For reverse prompting, just
-ask for something substantial ("Draft an email to the client about the delay")
-or say "interview me". Say "just do it" to skip the questions.
+Skills load on their own when a request matches:
+
+- **reverse-prompting:** ask for something substantial ("Draft an email to the client about the delay") or say "interview me". Say "just do it" to skip the questions, or "show me your plan first" to see the plan.
+- **rate-and-refine:** after a draft, say "rate it" or "make it 100".
+- **give-me-five:** ask for ideas, or say "give me five". Say "more radical" for the next round.
 
 ## Repository layout
 

@@ -1,13 +1,14 @@
 ---
 name: reverse-prompting
-description: Interview the user before doing a bigger piece of work. Use before writing a plan, an important email, a project outline, a meeting agenda, a proposal, a report or another substantial document, and whenever the user says "interview me" or "ask me questions first". Asks as many clarifying questions as the task needs, one at a time, about audience, context, objective and tone, skipping anything already known. Do not use for quick requests, small edits or factual questions, or when the user says "just do it".
+description: Interview the user before doing a bigger piece of work. Use before writing a plan, an important email, a project outline, a meeting agenda, a proposal, a report or another substantial document, and whenever the user says "interview me" or "ask me questions first". Asks as many clarifying questions as the task needs, one at a time, about audience, context, objective and tone, skipping anything already known, then for longer work shows a short plan for approval before drafting. Also use when the user says "show me your plan first" or "walk me through your thinking". Do not use for quick requests, small edits or factual questions, or when the user says "just do it".
 ---
 
 # Reverse prompting
 
 Instead of guessing what the user needs, let them fill in the gaps first. A few
 targeted questions, asked one at a time, give you the context that turns a
-generic draft into one that fits.
+generic draft into one that fits. For longer work, a short plan shown before
+drafting lets the user correct the direction before a full draft is written.
 
 ## When to use it
 
@@ -59,10 +60,26 @@ deliver, stating in one line the assumptions you made for what is still open.
      expected, that's fine; keep each one worth answering.
    - Stop as soon as you have enough; don't ask just to fill a quota.
 
-4. **Deliver.** After the last answer, write the result straight away. Open
-   with at most one line that reflects what you learned (e.g. "Here's a
-   concise, friendly update for the client, aimed at getting sign-off by
-   Friday:"), then the work itself.
+4. **Show the plan (bigger work only).** For long or multi-part
+   deliverables, such as plans, project outlines, proposals, reports and
+   documents longer than about a page, show the plan before drafting:
+   - 3 to 5 short lines: the approach, the structure (main sections or
+     steps), the key choices you made from the answers, and any assumption
+     you are unsure of.
+   - End with one question, e.g. "Good to go, or should I change anything?",
+     then stop and wait.
+   - If the user adjusts something, take it on board and draft. Show a new
+     plan only if the change is large.
+   - Skip this step for short pieces (a single email, an agenda, a message),
+     where the draft is quicker to judge than a plan, and when the user said
+     "just do it".
+   - Also do this whenever the user asks "show me your plan first", "walk me
+     through your thinking" or similar, even without an interview.
+
+5. **Deliver.** Once the answers (and, for bigger work, the plan) are in, write
+   the result straight away. Open with at most one line that reflects what you
+   learned (e.g. "Here's a concise, friendly update for the client, aimed at
+   getting sign-off by Friday:"), then the work itself.
 
 ## Example
 
@@ -85,3 +102,21 @@ deliver, stating in one line the assumptions you made for what is still open.
 >
 > **Claude:** Here's a client-ready 45-minute agenda built to end with agreed
 > scope and a first milestone date: ...
+
+(No plan step here: an agenda is short enough to judge directly.)
+
+## Example with a plan
+
+> **User:** Interview me, then write a project proposal for moving our team's
+> reports from spreadsheets to a dashboard.
+>
+> *(Claude asks its questions one at a time, as above.)*
+>
+> **Claude:** Here's my plan before I write it:
+> 1. Open with the cost of the current process (hours per week you mentioned).
+> 2. Three options, ending with the one you prefer, so it reads as a fair comparison.
+> 3. A 6-week rollout with a pilot on one report first.
+> 4. Short and non-technical, since it goes to your director.
+> 5. Assumption: no budget figure yet, so I'll leave cost as a range.
+>
+> Good to go, or should I change anything?
