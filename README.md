@@ -1,4 +1,4 @@
-# prompt-skills
+# Art of Prompting
 
 Prompting techniques packaged as [Claude skills](https://code.claude.com/docs/en/skills),
 shipped as a Claude Code plugin marketplace.
@@ -16,29 +16,29 @@ shipped as a Claude Code plugin marketplace.
 Add the marketplace, then install the plugin:
 
 ```
-/plugin marketplace add arturnkrsargsyan/prompt-skills
-/plugin install prompt-skills@prompt-skills
+/plugin marketplace add arturnkrsargsyan/art-of-prompting
+/plugin install art-of-prompting@art-of-prompting
 ```
 
 Or from a shell:
 
 ```
-claude plugin marketplace add arturnkrsargsyan/prompt-skills
-claude plugin install prompt-skills@prompt-skills
+claude plugin marketplace add arturnkrsargsyan/art-of-prompting
+claude plugin install art-of-prompting@art-of-prompting
 ```
 
 Restart Claude Code if the skills don't show up right away. To get updates later:
 
 ```
-/plugin marketplace update prompt-skills
+/plugin marketplace update art-of-prompting
 ```
 
 ### From a local clone
 
 ```
-git clone https://github.com/arturnkrsargsyan/prompt-skills.git
-claude plugin marketplace add ./prompt-skills
-claude plugin install prompt-skills@prompt-skills
+git clone https://github.com/arturnkrsargsyan/art-of-prompting.git
+claude plugin marketplace add ./art-of-prompting
+claude plugin install art-of-prompting@art-of-prompting
 ```
 
 ### Claude apps (claude.ai, desktop, mobile)

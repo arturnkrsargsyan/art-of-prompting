@@ -1,5 +1,5 @@
 {
-  "name": "prompt-skills",
+  "name": "art-of-prompting",
   "owner": {
     "name": "arturnkrsargsyan"
   },
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "prompt-skills",
+      "name": "art-of-prompting",
       "source": "./",
       "description": "Prompting techniques as skills, starting with reverse prompting: Claude interviews you before bigger tasks.",
       "version": "0.1.0",
