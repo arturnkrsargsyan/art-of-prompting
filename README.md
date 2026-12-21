@@ -11,6 +11,7 @@ shipped as a Claude Code plugin marketplace.
 | [`rate-and-refine`](skills/rate-and-refine/SKILL.md) | Say "rate it", "make it 100" or "refine this": Claude critiques the draft against your real goal (audience, objective, tone), lists the specific gaps, then rewrites to fix only those and keeps it short. If the draft is already good, it says so. |
 | [`give-me-five`](skills/give-me-five/SKILL.md) | For ideas, names, titles or approaches, or when you say "give me five": five genuinely different options, each labelled by its angle, plus Claude's pick. Then it offers five more, even more radical. |
 | [`pre-mortem`](skills/pre-mortem/SKILL.md) | Say "pre-mortem", "poke holes" or "devil's advocate": Claude imagines your idea already failed, explains why, ranks the risks, names the riskiest assumption, suggests cheap tests and gives a verdict (go / go with changes / rethink). |
+| [`idea-to-mvp`](skills/idea-to-mvp/SKILL.md) | Say "I have an idea" or "what's the MVP": a short interview, then a one-page brief covering the problem, who it's for, today's alternative, at most 3 core features, a "Not now" list, a testable finish line, a simple tech choice, the riskiest part and a first-week plan. |
 
 ## Install
 
@@ -58,6 +59,7 @@ Skills load on their own when a request matches:
 - **rate-and-refine:** after a draft, say "rate it" or "make it 100".
 - **give-me-five:** ask for ideas, or say "give me five". Say "more radical" for the next round.
 - **pre-mortem:** say "pre-mortem" or "poke holes in this" about an idea or plan.
+- **idea-to-mvp:** describe an app or project idea, or ask "what's the MVP?".
 
 ## Repository layout
 
