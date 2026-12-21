@@ -13,6 +13,7 @@ shipped as a Claude Code plugin marketplace.
 | [`pre-mortem`](skills/pre-mortem/SKILL.md) | Say "pre-mortem", "poke holes" or "devil's advocate": Claude imagines your idea already failed, explains why, ranks the risks, names the riskiest assumption, suggests cheap tests and gives a verdict (go / go with changes / rethink). |
 | [`idea-to-mvp`](skills/idea-to-mvp/SKILL.md) | Say "I have an idea" or "what's the MVP": a short interview, then a one-page brief covering the problem, who it's for, today's alternative, at most 3 core features, a "Not now" list, a testable finish line, a simple tech choice, the riskiest part and a first-week plan. |
 | [`debug-detective`](skills/debug-detective/SKILL.md) | Share an error, crash or failing test, or say "debug this": Claude gathers facts, reproduces the bug, ranks possible causes, tests them one at a time, makes the smallest root-cause fix (no masking the symptom), verifies it and explains what was wrong. |
+| [`break-it-down`](skills/break-it-down/SKILL.md) | Say "break this down", "where do I start" or "I'm overwhelmed": Claude defines what done looks like, splits the goal into milestones and 15–60 minute tasks for the first one, puts a first step under 15 minutes at the top, flags things with waiting time, and checks whether the deadline fits. |
 
 ## Install
 
@@ -62,6 +63,7 @@ Skills load on their own when a request matches:
 - **pre-mortem:** say "pre-mortem" or "poke holes in this" about an idea or plan.
 - **idea-to-mvp:** describe an app or project idea, or ask "what's the MVP?".
 - **debug-detective:** paste an error or stack trace, or say "debug this".
+- **break-it-down:** describe a big goal, or say "break this down" or "where do I start?".
 
 ## Repository layout
 
